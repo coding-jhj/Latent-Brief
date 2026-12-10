@@ -25,6 +25,8 @@ Morning briefing in Korea Standard Time. Source dates are local to the publicati
 
 The model has 34 billion learned parameters in total, and about 3 billion are active per token, a unit of text processed by the model. A mixture of experts (MoE) routes inputs to a subset of internal compute blocks, reducing the work done on each token. It does not necessarily give the model the memory footprint of a 3-billion-parameter network: the full set of weights must remain available to serve different routes. Upstage’s single-GPU claim specifies an 80 GB A100 and FP8 weights, which store numbers in an eight-bit floating-point format. A benchmark is a standardized test, not a substitute for measuring Korean-language accuracy, latency and concurrent throughput in production.
 
+**Go deeper:** The mixture of experts decides which computation blocks handle each token. Attention is a separate mechanism: it brings information from earlier tokens into the current computation. Solar Mini 4.5 combines linear attention, which summarizes earlier information in an internal state, with sparse attention, which directly consults selected earlier tokens. That combination reduces processing work on long inputs. The measured speed gains depend on the company’s test conditions. [Upstage engineering note, December 8](https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog)
+
 **Open sources**: [업스테이지 기술 발표 / Upstage release, 12/03](https://www.upstage.ai/blog/en/solar-mini-4-5) · [연합뉴스 / Yonhap, 12/09](https://www.yna.co.kr/view/AKR20261209045600017)
 
 ### 2. OpenAI reports update-aware reasoning in an internal model
@@ -100,5 +102,7 @@ A security guarantee is a commitment aimed at deterring renewed attack or provid
 **What happened**: South Korea’s trade ministry discussed manufacturing history, carbon footprint and other requirements on December 9 ahead of the EU battery passport.
 
 A battery passport is a digital record linked to an individual battery. A carbon footprint expresses greenhouse-gas emissions in carbon dioxide equivalents within a defined scope. Supply-chain traceability is the ability to document where inputs such as raw materials and components came from and where they passed. A finished-product maker may need records held by upstream suppliers, so compliance is more than generating a label. The practical questions are which products are covered, what data must be supplied, and how firms will exchange that evidence.
+
+**Timing clarification:** Beginning February 18, 2027, the passport applies to electric-vehicle batteries, light-transport batteries such as those in e-bikes, and industrial batteries above 2 kWh placed on the EU market or put into service. Carbon footprint, recycled content and supply-chain due diligence information have separate application dates, so they are not mandatory on the first day. Due diligence here means identifying and managing risks in the sourcing of materials. [European Commission FAQ, section 7.2](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/eu-digital-product-passport-faq-batteries_en) · [EU Batteries Regulation, Article 77](https://eur-lex.europa.eu/eli/reg/2023/1542/ojn)
 
 **Open sources**: [산업통상부 정책브리핑 / Korean trade ministry, 12/09](https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792858&pageIndex=1&repCode=nts)
