@@ -10,7 +10,7 @@ Key announcements from December 8 and recent consequential developments. Dates r
 2. **AI and cryptographic research restrictions:** Reuters reported on December 8 that Anthropic would restrict AI use for developing attacks on conventional and post-quantum cryptography. A December 5 joint statement with OpenAI provides context.
 3. **Portable context across AI agents:** On December 7 US time, NVIDIA, OpenAI, Microsoft and Notion announced an initiative for portable information across AI agents.
 4. **SageMaker Studio adds a HyperPod workflow guide:** AWS published a practical guide on December 7 for HyperPod EKS training, deployment and monitoring features originally announced November 23.
-5. **NHN Payco confirms a data breach:** On December 8 NHN Payco disclosed a breach affecting approximately 5.7 million personal members and 360,000 merchant members. The incident occurred on December 5.
+5. **NHN Payco confirms a data breach:** On December 8 NHN Payco disclosed a breach affecting approximately 5.7 million personal members and 360,000 merchant members. The exposure occurred on December 5 and the company confirmed it on December 6.
 6. **Exchange Server webmail emergency mitigation:** Microsoft disclosed Exchange Server CVE-2026-145693 on December 6. It remains an important response priority this week.
 7. **December Microsoft security updates:** The December 8 update review includes previously disclosed, exploited flaws such as Azure API Management CVE-2026-139934, first disclosed December 3.
 8. **South Korea's October current account surplus:** The Bank of Korea reported on December 8 a preliminary October current account surplus of $50.36 billion.
@@ -39,11 +39,11 @@ Reuters reported on December 8 that Anthropic would restrict AI use for developi
 
 **Detailed explanation and significance**
 
-Cryptography uses mathematics to protect confidentiality, integrity (detecting tampering), and authentication. Public-key cryptography separates public and private keys to enable secure communication and digital signatures. Post-quantum cryptography (PQC) aims to resist attacks by future quantum computers. AI is dual-use: it can help researchers identify weaknesses but could also automate abuse. The announcements do not establish that all cryptography is broken. The algorithms affected and verified consequences require further evidence.
+Cryptography uses mathematics to protect confidentiality, integrity (detecting tampering), and authentication. Public-key cryptography separates public and private keys to enable secure communication and digital signatures. Post-quantum cryptography (PQC) aims to resist attacks by future quantum computers. AI is dual-use: it can help researchers identify weaknesses but could also automate abuse. In their December 5 statement, the companies said the findings did not affect the post-quantum standards issued by the US National Institute of Standards and Technology (NIST). Claude’s December 8 policy and safeguards separately restrict developing new attacks on post-quantum algorithms as well. The algorithms affected and verified consequences require further evidence.
 
 **Source (12/08)**: [Read the original](https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/)
 
-Additional official source: [Anthropic & OpenAI, December 5](https://www.anthropic.com/news/joint-statement-cryptography)
+Additional official source: [Anthropic & OpenAI, December 5](https://www.anthropic.com/news/joint-statement-cryptography) · [Anthropic’s Claude policy update, December 8](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
 
 ### 3. Portable context across AI agents
 
@@ -75,11 +75,11 @@ HyperPod manages compute clusters for large-scale model training. A cluster grou
 
 **What happened**
 
-On December 8 NHN Payco disclosed a breach affecting approximately 5.7 million personal members and 360,000 merchant members. The incident occurred on December 5.
+On December 8 NHN Payco disclosed a breach affecting approximately 5.7 million personal members and 360,000 merchant members. The exposure occurred on December 5 and the company confirmed it on December 6.
 
 **Detailed explanation and significance**
 
-Unauthorized access means reaching systems or information without proper permission. Malware is software designed to perform harmful actions such as stealing data or privileges. Exposure of personal data does not prove payment fraud, but combined information can support targeted phishing, in which attackers impersonate a trusted organization. The company said payment information was not included. Incident investigation identifies affected accounts and systems and closes the access path. Watch for verified changes in scope and official follow-up guidance.
+Unauthorized access means reaching systems or information without proper permission. Malware is software designed to perform harmful actions such as stealing data or privileges. Exposure of personal data does not prove payment fraud, but combined information can support targeted phishing, in which attackers impersonate a trusted organization. The company said its investigation at the time had not found exposure of card details or payment passwords. Some account numbers were exposed in encrypted form, however. Exposure of encrypted data is not the same as evidence that it was decrypted. Incident investigation identifies affected accounts and systems and closes the access path. Watch for verified changes in scope and official follow-up guidance.
 
 **Source (12/08)**: [Read the original](https://www.yna.co.kr/view/AKR20261208112051017?section=society%2Fall)
 
