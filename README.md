@@ -8,12 +8,13 @@ A bilingual daily news archive covering AI, cybersecurity, politics, and economi
 
 ## 최신호 · Latest edition
 
-**2026.12.11** · [한국어](2026/12/11/ko.md) · [English](2026/12/11/en.md)
+**2026.12.12** · [한국어](2026/12/12/ko.md) · [English](2026/12/12/en.md)
 
 ## 날짜별 아카이브 · Archive
 
 ### 2026년 12월 · December 2026
 
+- **12/12** · [한국어](2026/12/12/ko.md) · [English](2026/12/12/en.md)
 - **12/11** · [한국어](2026/12/11/ko.md) · [English](2026/12/11/en.md)
 - **12/10** · [한국어](2026/12/10/ko.md) · [English](2026/12/10/en.md)
 - **12/09** · [한국어](2026/12/09/ko.md) · [English](2026/12/09/en.md)
