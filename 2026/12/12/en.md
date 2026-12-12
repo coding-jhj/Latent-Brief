@@ -12,7 +12,7 @@
 6. **Nigeria confirms immigration database breach; UK investigates passport leak**: Nigeria says the intrusion dates to 2025. Britain is investigating the apparent exposure of its nationals’ passport information.
 7. **Russia agrees to proposed holiday truces; Ukraine backs the plan**: Russia confirmed agreement to two temporary pauses and Ukraine expressed support. The terms still need to be worked out.
 8. **UK economy stalls in October as services output slips**: The UK economy was flat month on month. Real GDP still rose 0.6% in the three months to October compared with the previous three months.
-9. **US opens national security investigation into battery and storage imports**: The probe covers components such as battery cells, electrodes and electrolytes. No additional tariff has been decided.
+9. **US publishes draft notice for comments on battery import investigation**: The Commerce Department released its draft public-comment notice on December 11 for an investigation that began November 3. No new tariff has been decided.
 10. **Won strengthens against the dollar while foreign portfolio outflows continue**: The dollar fell from 1,334.3 won at the end of October to 1,319.9 won on December 9. Foreign investors were net sellers of both Korean stocks and bonds in November.
 
 ## Full stories
@@ -87,13 +87,13 @@ Over the three months to October, services grew 0.6% and production rose 0.9%, w
 
 Source: [Office for National Statistics](https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026) (Dec 11)
 
-#### 9. US opens national security investigation into battery and storage imports
+#### 9. US publishes draft notice for comments on battery import investigation
 
-The US Department of Commerce said on December 11 it had opened a national security investigation into imports of batteries, high-performance energy storage systems and related parts. Reuters reported that the Section 232 probe covers battery cells as well as anodes, cathodes and electrolytes.
+On December 11, the US Commerce Department made its draft notice requesting public comment on battery imports available for inspection. The notice says the Section 232 national security investigation began on November 3. Formal publication in the Federal Register is scheduled for December 16.
 
-The scope includes products used in the electric grid and electric vehicles, alongside battery storage and power conversion equipment such as inverters. The announcement opened an investigation; it did not impose a new tariff or set a rate.
+The probe covers batteries used in electric grids and electric vehicles, high-performance energy storage systems, battery cells, anodes, cathodes, electrolytes, and equipment such as inverters and other power conversion systems. Commerce plans to accept comments for 21 days after publication. The notice does not impose a new tariff or set a rate.
 
-Source: [Reuters](https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/) (Dec 11)
+Source: [US Department of Commerce notice](https://public-inspection.federalregister.gov/2026-25552.pdf) (Dec 11, public inspection)
 
 #### 10. Won strengthens against the dollar while foreign portfolio outflows continue
 
