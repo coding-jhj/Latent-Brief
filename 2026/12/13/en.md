@@ -47,9 +47,9 @@ Sources: [대한민국 정책브리핑 · Korea Policy Briefing](https://www.kor
 
 #### 4. Pulmuone discloses online store breach affecting about 570,000 people
 
-Pulmuone disclosed the breach on December 12 through its Shop Pulmuone website and individual text messages. The company said unauthorized access took place on December 9 and estimated that about 570,000 people were affected, including active and dormant account holders and gift recipients.
+Pulmuone disclosed the breach on December 12 through its Shop Pulmuone website and individual text messages. The company said it confirmed the exposure from unauthorized access at around 8:32 p.m. Korea time on December 9. It estimated that about 570,000 people were affected, including active and dormant account holders and gift recipients.
 
-The information varied by person and included details such as names, contact information, addresses and encrypted account passwords. ETNews reported that around 5,800 building entry codes were among the exposed records. Pulmuone warned customers to watch out for messages or calls impersonating the company.
+The information varied by person and included details such as names, contact information, addresses and encrypted account passwords. ETNews reported that around 5,800 building entry codes were among the exposed records. Pulmuone advised customers to change any passwords they reused on other sites and any building entry codes saved with gift deliveries, and to watch out for messages or calls impersonating the company.
 
 Sources: [연합뉴스 · Yonhap](https://www.yna.co.kr/view/AKR20261212033451030) (12/12) · [전자신문 · ETNews](https://m.etnews.com/20261212000039) (12/12)
 
