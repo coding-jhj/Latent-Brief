@@ -4,7 +4,7 @@
 
 ## 3-minute briefing
 
-1. **Two SK Telecom recommendation papers accepted at international conferences**: The company says its internal deployment of CURE raised both clicks and purchase conversions by more than 50% relative to its previous model.
+1. **Two SK Telecom recommendation papers accepted at international conferences**: In SK Telecom's production trial, CURE raised the click-through rate from 9.04% to 14.07% and the purchase conversion rate from 1.93% to 2.90%.
 2. **Google sets a new Gemini 4 cache-write rate**: Starting January 12, 2027, writing input to cache will cost 1.25 times the regular input rate for the applicable tier.
 3. **California orders preparations for emergency AI shutdown procedures**: Newsom's order directs agencies to prepare. It does not enact SB 27 or order any model to shut down.
 4. **NICE Information & Telecommunication reports exposure of 45,980 records**: The data included merchant and employee details. The company said card and bank account numbers were not exposed.
@@ -21,19 +21,19 @@
 
 #### 1. Two SK Telecom recommendation papers accepted at international conferences
 
-SK Telecom said on December 13 that two papers on personalized recommendations had been accepted at NeurIPS and CIKM. CURE, presented at NeurIPS in Sydney, uses activity in one service to predict which products a customer might prefer in another. SK Telecom reported gains of more than 50% in both click-through and purchase conversion rates when it deployed CURE in its internal marketing system.
+SK Telecom said on December 13 that two papers on personalized recommendations had been accepted at NeurIPS and CIKM. CURE, presented at NeurIPS in Sydney, uses activity in one service to predict which products a customer might prefer in another. In a production trial from August to December 2025, the authors reported a click-through rate of 14.07%, up from 9.04% for the conventional machine-learning model. The purchase conversion rate rose from 1.93% to 2.90%.
 
-DuELRec, accepted at CIKM in Rome, aims to prevent irrelevant activity from degrading recommendations when histories from several services are combined. SK Telecom said it trained a recommendation model on activity from roughly five million customers across 14 service areas and saw click-through rates rise by about 48% versus its previous model in deployments including T World.
+DuELRec, accepted at CIKM in Rome, aims to prevent irrelevant activity from degrading recommendations when histories from several services are combined. The researchers trained the model on activity from roughly five million users across 14 service areas. In a separate trial in a personal assistant app from January to March 2025, the click-through rate rose from 0.90% for the comparison model to 1.33% for DuELRec.
 
-Sources: [Yonhap](https://www.yna.co.kr/view/AKR20261213014800017) (12/13)
+Sources: [Yonhap](https://www.yna.co.kr/view/AKR20261213014800017) (Dec. 13) · [CURE paper, production trial](https://arxiv.org/html/2612.04785v1#S5.SS6) · [DuELRec paper](https://arxiv.org/html/2608.23131v1)
 
 #### 2. Google sets a new Gemini 4 cache-write rate
 
-AI Times reported on December 13 that Google announced a developer pricing change for Gemini 4 cache writes on December 11, US time. Google Cloud's pricing table lists January 12, 2027, as the start date for cache-write charges.
+Google said in its December 11 Gemini API release notes that starting January 12, 2027, writing input to cache on Gemini 4 will cost 1.25 times the standard input price for the developer's service tier.
 
-The new rate applies to storing input in cache, not to the discounted rate for reading cached input. Services that repeatedly send similar input will therefore need to account for both how much is newly cached and how often it is reused.
+Reading input already in cache will still cost 95% less than the standard input price. Google says cached input will be eligible for that discount for at least five minutes by default. Developers can disable new writes per request, and batch jobs are exempt from the change for now.
 
-Sources: [Google Cloud](https://cloud.google.com/model-garden/pricing?hl=ko) (가격표 · pricing table) · [AI타임스](https://www.aitimes.com/news/articleView.html?idxno=218385) (12/13)
+Sources: [Gemini API release notes](https://aistudio.google.com/docs/changelog#12-11-2026) (Dec. 11) · [Gemini API caching and pricing guide](https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes)
 
 #### 3. California orders preparations for emergency AI shutdown procedures
 
