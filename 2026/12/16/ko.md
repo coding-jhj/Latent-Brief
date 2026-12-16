@@ -25,13 +25,17 @@
 
 출처: [Yonhap](https://www.yna.co.kr/amp/view/AKR20261215161700017) (12/15) · [ETNews](https://m.etnews.com/20261215000447) (12/15)
 
+**12월 16일 오후 업데이트 (한국시간):** 네이버가 이날 버드 출시를 공식 발표했습니다. 네이버에 따르면 결제와 예약 확정은 이용자 승인 없이는 진행되지 않습니다. 연합뉴스의 출시일 체험에서도 버드가 주문을 준비한 뒤 기자가 네이버페이에서 직접 인증해야 결제가 완료됐습니다. 식당은 온라인 예약을 지원했지만, 대신 전화를 걸어 달라는 요청에는 전화번호를 안내했습니다.
+
+[네이버 출시 발표](https://navercorp.com/media/pressReleasesDetail?seq=10035002) (12/16) · [연합뉴스 사용기](https://www.yna.co.kr/view/AKR20261216091500017?section=industry%2Fdistribution-service-industry) (12/16)
+
 #### 2. 앤트로픽, 클로드가 쓰이는 업무 범위가 넓어졌다고 발표
 
 앤트로픽은 15일 2026년 10월까지의 클로드 사용 데이터를 공개했습니다. 채팅 데이터에서 가장 많이 등장한 상위 1% 업무 유형이 차지한 대화 비중은 2024년 10월 약 32%에서 2026년 10월 26%로 낮아졌습니다. 상위 10%가 차지한 비중도 79%에서 68%로 줄었습니다.
 
 클로드 코드에서는 5월부터 10월 사이 소프트웨어 수정·구축·설정에 해당하는 세션 비중이 56%에서 45%로 줄고, 문서·보고서·분석을 만드는 세션은 19%에서 23%로 늘었습니다. 이는 앤트로픽이 자사 서비스 이용 기록을 분석한 결과로, 전체 노동시장에서 업무가 얼마나 자동화됐는지를 측정한 수치는 아닙니다.
 
-출처: [Anthropic Economic Index](https://www.anthropic.com/research/economic-index-data-release-december-2026) (12/15)
+출처: [Anthropic Economic Index](https://www.anthropic.com/research/economic-index-data-release-december-2026) (12/15) · [원본 데이터](https://huggingface.co/datasets/Anthropic/EconomicIndex)
 
 #### 3. 딥시크, V4.1 Flash 모델 업데이트
 
