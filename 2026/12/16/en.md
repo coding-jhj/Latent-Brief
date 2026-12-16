@@ -25,13 +25,17 @@ Yonhap and ETNews reported on December 15 that Naver planned to release Bird on 
 
 Sources: [Yonhap](https://www.yna.co.kr/amp/view/AKR20261215161700017) (12/15) · [ETNews](https://m.etnews.com/20261215000447) (12/15)
 
+**December 16 afternoon update (Korea time):** Naver confirmed that Bird had launched. The company says Bird does not finalize payments or bookings without the user’s approval. In Yonhap’s launch-day test, Bird prepared an order, but the reporter had to authenticate in Naver Pay to complete it. Bird supported online restaurant booking, but when asked to call a restaurant, it provided the phone number instead.
+
+[Naver launch announcement](https://navercorp.com/media/pressReleasesDetail?seq=10035002) (12/16) · [Yonhap’s hands-on report](https://www.yna.co.kr/view/AKR20261216091500017?section=industry%2Fdistribution-service-industry) (12/16)
+
 #### 2. Anthropic finds Claude use spreading across a wider range of tasks
 
 Anthropic released Claude usage data through October 2026 on December 15. In its chat data, the share of conversations involving the most common 1% of task categories fell from about 32% in October 2024 to 26% in October 2026. The share for the top 10% also fell, from 79% to 68%.
 
 In Claude Code, the share of sessions tied to fixing, building or configuring software fell from 56% in May to 45% in October, while the share producing documents, reports or analysis rose from 19% to 23%. The analysis reflects activity on Anthropic’s services; it does not measure how much work across the wider economy has been automated.
 
-Sources: [Anthropic Economic Index](https://www.anthropic.com/research/economic-index-data-release-december-2026) (12/15)
+Sources: [Anthropic Economic Index](https://www.anthropic.com/research/economic-index-data-release-december-2026) (12/15) · [Underlying dataset](https://huggingface.co/datasets/Anthropic/EconomicIndex)
 
 #### 3. DeepSeek updates its V4.1 Flash model
 
