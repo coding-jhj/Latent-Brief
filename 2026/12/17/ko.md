@@ -101,4 +101,4 @@ S&P 글로벌은 조사 결과가 4분기 약 0.2%의 경제성장과 부합한�
 
 10월의 전월 대비 증가율은 0.2%에서 0.3%로 수정됐습니다. 11월 수치는 잠정치이며 계절과 영업일 차이는 반영하지만 물가 변동은 제거하지 않습니다.
 
-출처: [US Census Bureau release](https://www.census.gov/retail/marts/www/marts_current.pdf?os=httpwww.bing.com#page=1) (12/16)
+출처: [US Census Bureau, CB26-203](https://www.census.gov/retail/marts/www/marts_current.pdf#page=1) (12/16) · [미 인구조사국 과거 발표 목록](https://www.census.gov/retail/marts/historic_releases.html) · [Associated Press via ABC News](https://abcnews.com/amp/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349) (12/16)
