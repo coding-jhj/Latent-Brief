@@ -101,4 +101,4 @@ The US Census Bureau reported on December 16 that retail and food-service sales 
 
 October’s month-on-month increase was revised from 0.2% to 0.3%. The November figures are preliminary and account for seasonal patterns and trading-day differences but do not adjust for price changes.
 
-Sources: [US Census Bureau release](https://www.census.gov/retail/marts/www/marts_current.pdf?os=httpwww.bing.com#page=1) (12/16)
+Sources: [US Census Bureau, CB26-203](https://www.census.gov/retail/marts/www/marts_current.pdf#page=1) (12/16) · [Census historical archive](https://www.census.gov/retail/marts/historic_releases.html) · [Associated Press via ABC News](https://abcnews.com/amp/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349) (12/16)
