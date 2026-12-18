@@ -40,11 +40,13 @@ Sources: [Google Korea, 12/17](https://blog.google/intl/ko-kr/company-news/techn
 
 #### 3. KT expands safety assessments to agentic and physical AI
 
-KT published its 2026 responsible AI report on Dec. 17 and said its assessments now cover systems that act autonomously and systems that operate in physical environments. The company reorganized its risk inventory across general-purpose, agentic and physical AI, identifying 55 categories and 592 specific risks. It also built an internal platform that automates tasks from preparing evaluation data to generating reports.
+In announcing its 2026 responsible AI report on Dec. 17, KT said its assessments now cover systems that act autonomously and systems that operate in physical environments. The company reorganized its risk inventory across general-purpose, agentic and physical AI, identifying 55 categories and 592 specific risks. It also built an internal platform that automates tasks from preparing evaluation data to generating reports.
+
+KT said 49 of the 57 model and agent safety evaluations it conducted through Nov. 30 involved agents. That is not a count of passes. For the My KT app, it looked beyond the final reply to check whether the assistant would try to act on an improper payment request or turn down legitimate requests unnecessarily.
 
 For 2027, KT highlighted agent identity and permissions, privacy in long-term memory, and the safety of systems operating in physical environments. The risk count describes what KT plans to assess, not how well any individual product performed.
 
-Sources: [KT, 12/17](https://kode.kt.com/blog/article/19253) · [뉴시스 / Newsis, 12/17](https://nwww.newsis.com/view/NISX20261217_0003912508)
+Sources: [KT report (Korean), pp. 5, 13 and 20](https://ax.kt.com/api/v1/files/insight-attachment/e3a4e06c-dc99-444d-ae2f-625f44267219.pdf?download=2026_RAI_Report_ko.pdf) · [Bloter, 12/17](https://www.bloter.net/news/articleView.html?idxno=681737) · [KT, 12/17](https://kode.kt.com/blog/article/19253) · [뉴시스 / Newsis, 12/17](https://nwww.newsis.com/view/NISX20261217_0003912508)
 
 #### 4. Four U.S. states sue to seek independent oversight of high-risk AI
 
