@@ -10,7 +10,7 @@ Morning edition · 08:00 KST
 2. **OpenAI releases GPT-Live-1.2 with live video during voice conversations** — The rollout adds mobile camera and screen sharing and makes live video available through the API.
 3. **Thinking Machines Lab begins limited release of Inkling Interaction** — The initial preview is for U.S. adults, with the camera off by default.
 4. **South Korea plans a single reporting channel for breaches** — The government plans a reporting pilot in 2027 and early use of a domestic security AI model to protect critical infrastructure.
-5. **Intrusion at South Korea's government AI lab exposed 69 development projects** — The October incident was reported on Dec. 18; 14 personal-information records were also accessed without authorization.
+5. **Intrusion at South Korea's government AI lab exposed 69 development projects** — The October incident was reported on Dec. 18; details of 14 users were also accessed without authorization.
 6. **Australian lender AMP says supplier breach exposed data on about 4,950 people** — The incident involved identity and mortgage application records; AMP says deposit and transaction accounts were unaffected.
 7. **Lee and Trump meet at Mar-a-Lago for their fourth summit** — Trump raised trade and troop costs. No joint outcome had been confirmed by 8 a.m. Korea time.
 8. **Bank of Japan raises its policy rate to 1.5%** — The board voted 7–2 for a quarter-point increase, effective Dec. 21.
@@ -57,11 +57,11 @@ Sources: [개인정보보호위원회 브리핑 / Korean government briefing, 12
 
 #### 5. Intrusion at South Korea's government AI lab exposed 69 development projects
 
-South Korea's interior ministry said on Dec. 18 that an outsider accessed the public GitLab repository for its government AI lab on Oct. 13–19. The repository let public servants share work developed with AI coding tools. The ministry said 69 projects were taken and 14 personal-information records, including names, organizations or email addresses, were viewed without authorization.
+South Korea's interior ministry said on Dec. 18 that an outsider accessed the government AI lab's pilot GitLab service on Oct. 13–19. Public servants used the service to share their development work. The ministry said 25 of the 69 projects copied in the incident had already been made public, and none of the 69 projects contained personal information.
 
-After notification by the National Intelligence Service, the ministry blocked outside access and restricted the repository to lab users. The number of projects taken is separate from the number of personal records accessed.
+Separately, the intruder viewed details of 14 users, including names, organizations and email addresses. The ministry said it found no sign that those details had been sent outside the system and notified all 14 users individually. After the National Intelligence Service notified it of the incident, the ministry restricted repository access to the lab's assigned development environments.
 
-Sources: [연합뉴스 / Yonhap, 12/18](https://www.yna.co.kr/amp/view/AKR20261218096600530)
+Sources: [행정안전부 / Interior Ministry, 12/18](https://www.korea.kr/briefing/actuallyView.do?newsId=148978342) · [연합뉴스 / Yonhap, 12/18](https://www.yna.co.kr/amp/view/AKR20261218096600530)
 
 #### 6. Australian lender AMP says supplier breach exposed data on about 4,950 people
 
