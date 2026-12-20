@@ -8,7 +8,7 @@ Morning edition · 08:00 KST
 
 1. **Anthropic plans to restrict pretraining research in its next Opus model** — The policy starts with the next model, not all Claude models today.
 2. **Google launches Gemini Helium for high-volume work** — API pricing is $1.50 per million input tokens and $7.50 per million output tokens.
-3. **OpenAI study finds researchers identified key Codex decisions 51% of the time** — OpenAI asked researchers what their agents had actually done in recent experiment design sessions.
+3. **OpenAI study: 51% accuracy on attempted questions about the highest-rated Codex decisions** — The figure covers only decisions researchers rated 7 out of 7 for importance.
 4. **Hancom With breach exposes 25,903 records from an email backup server** — Another 158 records were exposed from the website. Record counts and affected people are distinct.
 5. **Australia's Kmart and Aldi disclose separate security incidents** — Kmart reported exposure of order-related customer data; Aldi said its customer data was unaffected.
 6. **Singapore's Seedly reports exposure of data from a former spending tool** — Some users' balances and transaction records were accessed; the number affected was not disclosed.
@@ -37,9 +37,9 @@ Google said that at its default setting, Helium matched Hydrogen's highest intel
 
 Sources: [Google, 12/18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [Google Cloud developer guide, 12/18](https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium)
 
-#### 3. OpenAI study finds researchers identified key Codex decisions 51% of the time
+#### 3. OpenAI study: 51% accuracy on attempted questions about the highest-rated Codex decisions
 
-In an internal study published Dec. 18, OpenAI asked researchers multiple-choice questions about experiment-design decisions in a recent Codex session. For choices researchers rated most important, they correctly identified what their agent had done 51% of the time, against a 33% random-choice baseline. The test measured awareness of an agent's choice, not whether that choice was right.
+In an internal study published Dec. 18, OpenAI posed a total of 540 questions to 94 researchers about research design decisions in recent Codex sessions. When researchers rated a decision 7 out of 7 for importance and selected an answer, they correctly identified what Codex had done on 51% of those questions. Questions without a selected answer were excluded. Random guessing among three choices would yield 33% accuracy. The test measured awareness of an agent's choice, not whether that choice was right.
 
 Excluding bulk workflows, the company counted 16 times as many Codex research-design decisions in November as in April, while traffic rose eightfold. The study covers OpenAI's internal workflows and does not establish a rate for all Codex users or other agents.
 
