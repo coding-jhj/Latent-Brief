@@ -6,7 +6,7 @@ Cutoff: 8:00 a.m. Korea Standard Time, December 21
 
 ## 3-minute briefing
 
-1. **China-led AI cooperation body holds its first council meeting**. The organization formed by 29 founding countries in July appointed its first secretary-general in Shanghai.
+1. **China-led AI cooperation body holds its first council meeting**. The organization formed by 29 founding countries in July appointed its first secretary-general and adopted internal rules in Shanghai.
 2. **LG Innotek plans CES debut for robot cameras, hands and a vehicle sensor module**. The company plans to show about 40 products and display live sensor data from a demonstration car.
 3. **FAA denies it plans to replace air traffic controllers with AI**. The agency disputed a report that officials were pushing to hand some controller duties to AI.
 4. **Korea’s human resources agency reports data breach affecting 80,839 users**. The agency said it notified affected users of its skills standards and skills records sites by text and email.
@@ -23,11 +23,11 @@ Cutoff: 8:00 a.m. Korea Standard Time, December 21
 
 #### 1. China-led AI cooperation body holds its first council meeting
 
-The World Artificial Intelligence Cooperation Organization (WAICO) convened its first full council meeting in Shanghai on Dec. 19, China’s foreign ministry said. In coverage published the next day, Yonhap reported that about 300 representatives from member countries attended. Chinese Vice Foreign Minister Ma Zhaoxu chaired the meeting, and Chen Jie, a vice president of the Chinese Academy of Engineering, was named the first secretary-general. China, Brazil and Russia were among the 29 countries that took part in founding the organization in July.
+The World Artificial Intelligence Cooperation Organization (WAICO) convened its first full council meeting in Shanghai on Dec. 19, China’s foreign ministry said. Reports published the next day put attendance at roughly 300, including representatives from member countries and other international organizations. Chinese Vice Foreign Minister Ma Zhaoxu chaired the meeting, and Chen Jie, a vice president of the Chinese Academy of Engineering, was named the first secretary-general. China, Brazil and Russia were among the 29 countries that took part in founding the organization in July.
 
-Chinese Foreign Minister Wang Yi opposed restrictions on AI supply chains and called for UN-led rules and cooperation on monitoring, early warnings and emergency response. The meeting did not bring new international regulations into force. Its concrete steps were to convene the council and appoint the first secretary-general.
+Chinese Foreign Minister Wang Yi opposed restrictions on AI supply chains and called for UN-led rules and cooperation on monitoring, early warnings and emergency response. The council adopted rules for conducting its meetings and running its secretariat. They govern the organization’s own operations; they are not new international regulations for members.
 
-Sources: [중국 외교부 연설 / China foreign ministry remarks (12/19)](https://www.mfa.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html) · [연합뉴스 / Yonhap (12/20)](https://www.yna.co.kr/amp/view/AKR20261220031200083)
+Sources: [중국 외교부 연설 / China foreign ministry remarks (12/19)](https://www.mfa.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html) · [연합뉴스 / Yonhap (12/20)](https://www.yna.co.kr/amp/view/AKR20261220031200083) · [신화통신 회의 결과 / Xinhua meeting report (12/20)](https://english.www.gov.cn/news/202612/20/content_WS6b27347ec6d00ca5f9a0f0e2.html)
 
 #### 2. LG Innotek plans CES debut for robot cameras, hands and a vehicle sensor module
 
