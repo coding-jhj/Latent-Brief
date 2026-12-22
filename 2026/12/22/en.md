@@ -7,7 +7,7 @@ Cutoff: 8:00 a.m. Korea Standard Time, December 22
 ## 3-minute briefing
 
 1. **OpenAI brings GPT-Ada to selected partners**. GPT-Ada is the first Voyager model, not a general ChatGPT or API release.
-2. **Anthropic releases Claude Opus 5.6 and Sonnet 5.6**. Sonnet becomes the free plan’s default; the previously announced pretraining research restriction applies to the new Opus.
+2. **Anthropic releases Claude Opus 5.6 and Sonnet 5.6**. Sonnet becomes the free plan’s default; the new Opus restricts specified pretraining research regardless of model size.
 3. **Four U.S. senators urge scrutiny of Nvidia’s Hugging Face deal**. The letter challenges a proposed deal worth nearly $13 billion; it is not a decision to block it.
 4. **Shared work system at nine Jeonbuk agencies breached**. About 500 people used the system; that is not a confirmed count of people whose data was taken.
 5. **Sompo Japan estimates up to 27.57 million records may have been exposed**. The insurer’s preliminary upper bound counts records, not distinct people.
@@ -33,9 +33,9 @@ Sources: [OpenAI (12/21)](https://openai.com/index/voyager/) · [Reuters via Vir
 
 Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec. 21 U.S. time, saying both improved at coding and professional work. Sonnet 5.6 became the default on Claude’s free plan. API prices stayed unchanged: $4 for input and $20 for output per million tokens for Opus, and $2 and $10 respectively for Sonnet.
 
-The two releases did not receive identical restrictions. Anthropic’s system card says Opus 5.6 incorporates the previously announced block on large language model pretraining research. The company expects most general coding and traditional AI research to be unaffected, but acknowledged that some harmless requests could initially be blocked.
+Anthropic implemented the policy it announced last week. It says Opus 5.6 screens requests concerning language model pretraining, including work on data, tokenization, architecture, optimization algorithms and scaling, irrespective of the model’s size. Sonnet 5.6 does not use that request classifier. General coding and fine-tuning fall outside its intended scope, although harmless requests may be blocked by mistake. Separately, Anthropic changed how both models were trained to limit their progress in certain AI research capabilities, including pretraining.
 
-Sources: [Anthropic 시스템 카드 / system card (12/21)](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · [Reuters (12/21)](https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/)
+Sources: [Anthropic 출시 발표 / release announcement (12/21)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [AI 연구 제한 정책 / AI research policy (12/18)](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [Anthropic 시스템 카드 / system card (12/21)](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · [Reuters (12/21)](https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/)
 
 #### 3. Four U.S. senators urge scrutiny of Nvidia’s Hugging Face deal
 
@@ -57,11 +57,11 @@ Sources: [연합뉴스 / Yonhap (12/21)](https://www.yna.co.kr/amp/view/AKR20261
 
 #### 5. Sompo Japan estimates up to 27.57 million records may have been exposed
 
-Sompo Japan said on Dec. 21 that as many as 27.57 million records relating to customers and employees may have been exposed in a breach at its survey contractor. The records under review include files pairing policyholders’ names and contact details with policy numbers, as well as survey responses. The insurer said some free-text responses might contain health information.
+Sompo Japan said on Dec. 21 that as many as 27.57 million records relating to customers and employees may have been exposed in a breach at its survey contractor. The insurer learned of the incident from Scala Communications on Dec. 4 and first disclosed it on Dec. 7. On Dec. 8, Scala confirmed data theft from environments belonging to eight client companies; that does not establish that all 27.57 million Sompo records were taken. The records under review include files pairing policyholders’ names and contact details with policy numbers, as well as survey responses. The insurer said some free-text responses might contain health information.
 
-It had not confirmed exposure of bank account details, credit card information or Japan’s national identification numbers. The 27.57 million figure is an upper bound for potentially affected records. The company is checking for duplicates and identifying the affected individuals. A different service at the same contractor was breached in October.
+It had not confirmed exposure of bank account details, credit card information or Japan’s national identification numbers. The 27.57 million figure is an upper bound for potentially affected records. The company is checking for duplicates and identifying the affected individuals. On Dec. 21 Sompo said it had found no unauthorized access to its own systems and no confirmed publication or misuse of its customer data. A different service at the same contractor was breached in October.
 
-Sources: [손보재팬 공지 / Sompo Japan notice (12/21)](https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf) · [ITmedia (12/21)](https://www.itmedia.co.jp/news/article/2612/21/2000004258/)
+Sources: [손보재팬 공지 / Sompo Japan notice (12/21)](https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf) · [ITmedia (12/21)](https://www.itmedia.co.jp/news/article/2612/21/2000004258/) · [위탁사 공지 / Scala Communications (12/08)](https://scala-com.jp/news/2026/12-1/)
 
 #### 6. Voya Financial discloses unauthorized access to two portals
 
